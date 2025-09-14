@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+
+    
+}
+#lightboxpart{
+    padding: 50px;
+    background: purple;
+    
+}
+
+
+#venoboxpart{
+    padding: 50px;
+    background: blueviolet;
+}
+
+.videobox{
+    padding: 50px;
+    background: blueviolet;
+    position: relative;
+}
+.videobox i{
+    font-size: 100px;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
